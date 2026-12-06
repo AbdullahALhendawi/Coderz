@@ -10,7 +10,50 @@
       <a href="schedule.html">المواعيد</a>
       <a href="enquiry.html">الاستفسار</a>
     </nav>
-    <h1>عندك سؤال؟</h1>
-    <p>نستقبل استفسارتكم هنا</p>
+    <form>
+      <h1>عندك سؤال؟</h1>
+      <p>نستقبل استفسارتكم هنا</p>
+      <label for="fullname">الأسم كامل</label>
+      <input
+        id="fullname"
+        name="fullname"
+        type="text"
+        placeholder="abdullah alhendawi"
+        autocomplete="name"
+      /><br />
+      <label for="email">البريد الإلكتروني</label>
+
+      <input
+        id="email"
+        name="email"
+        type="text"
+        placeholder="email@gmail.com"
+        autocomplete="email"
+      /><br />
+      <label for="phonenumber">رقم الجوال</label>
+      <input
+        id="phonenumber"
+        name="phonenumber"
+        type="number"
+        placeholder="0535715540"
+        autocomplete="tel"
+      />
+      <br />
+      <label for="course">الكورس</label>
+      <select id="course" name="course">
+        <option>اختر كورسا</option>
+        <option value="content">HTML CONTENT</option>
+        <option value="forms">HTML FORMS</option></select
+      ><br />
+      <label for="seats">عدد المقاعد</label>
+      <input id="seats" name="seats" type="number" value="1" min="1" /><br />
+      <label for="date">التاريخ المفضل</label>
+      <input type="date" id="date" name="date" />
+      <br />
+      <label for="massage">استفسارك</label><br />
+      <textarea id="massage" name="massage" rows="5" cols="40"></textarea>
+      <br />
+      <button type="submit">انتهيت</button>
+    </form>
   </body>
 </html>
