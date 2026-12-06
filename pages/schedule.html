@@ -3,6 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <title>مواعيد الكورسات - Coderz</title>
+    <style>
+      table,
+      th,
+      td {
+        border: 1px solid black;
+        border-collapse: collapse;
+      }
+    </style>
   </head>
   <body>
     <nav>
@@ -12,5 +20,38 @@
     </nav>
     <h1>مواعيد الكورسات</h1>
     <p>تعرف هنا على مواعيد كورسات هذا الشهر.</p>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">الكورس</th>
+          <th scope="col">اليوم</th>
+          <th scope="col">عدد الساعات</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row" rowspan="2">HTML CONTENT</th>
+          <td>الأحد</td>
+          <td>2</td>
+        </tr>
+        <tr>
+          <td>الثلاثاء</td>
+          <td>3</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr>
+          <th scope="row">HTML FORMS</th>
+          <td>الخميس</td>
+          <td>4</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th scope="row" colspan="2">مجموع الساعات</th>
+          <td>9</td>
+        </tr>
+      </tfoot>
+    </table>
   </body>
 </html>
